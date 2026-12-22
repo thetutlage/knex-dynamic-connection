@@ -38,6 +38,7 @@ function generateConnection(settings) {
         clientSecret: settings.clientSecret,
         tenantId: settings.tenantId,
         msiEndpoint: settings.msiEndpoint,
+        credential: settings.credential,
       },
     },
     server: settings.server || settings.host,
